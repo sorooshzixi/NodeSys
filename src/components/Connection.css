@@ -1,0 +1,48 @@
+/* Connection Styles */
+.connection {
+  pointer-events: none;
+}
+
+.connection path {
+  stroke-width: 2px;
+  fill: none;
+  transition: stroke 0.2s ease;
+}
+
+.connection:hover path {
+  stroke-width: 3px;
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.5));
+}
+
+.connection.temporary path {
+  stroke: #888;
+  stroke-dasharray: 5, 5;
+  opacity: 0.7;
+}
+
+.connection circle {
+  fill: #333;
+  stroke: #666;
+  stroke-width: 1;
+}
+
+/* Different connection colors based on direction or type could be added here */
+.connection.string path {
+  stroke: #4CAF50;
+}
+
+.connection.number path {
+  stroke: #2196F3;
+}
+
+.connection.boolean path {
+  stroke: #FF9800;
+}
+
+.connection.array path {
+  stroke: #9C27B0;
+}
+
+.connection.object path {
+  stroke: #F44336;
+}
